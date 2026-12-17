@@ -12,7 +12,7 @@
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "^21.2.0",
     "prettier": "3.10.2",
-    "semantic-release": "25.0.9"
+    "semantic-release": "26.0.1"
   },
   "peerDependencies": {
     "prettier": ">=2.4.0"
